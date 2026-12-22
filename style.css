@@ -1,0 +1,5 @@
+#panel { position: fixed; top: 12px; left: 12px; z-index: 10; display: flex; flex-wrap: wrap; gap: 8px;
+         max-width: calc(100% - 24px); padding: 10px; border-radius: 10px; background: rgba(255,255,255,.9); }
+#panel button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2F5F99; color: #fff;
+                font: 14px sans-serif; cursor: pointer; }
+#panel button:hover, #panel button:focus-visible { background: #1F4470; }
